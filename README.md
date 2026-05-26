@@ -73,7 +73,7 @@ $env:GOOGLE_API_KEY = "your_key_here"
 
 **4. Add the database**
 
-Copy `hr_attrition.db` from the [workplace-hr-analytics](https://github.com/maaazkashif/workplace-hr-analytics) repo into this folder, or run:
+Run:
 ```bash
 python 01_load_to_sqlite.py
 ```
