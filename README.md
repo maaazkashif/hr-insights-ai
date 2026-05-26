@@ -19,11 +19,11 @@ A GenAI-powered HR analytics assistant that lets non-technical stakeholders ask 
 ```
 User Question (Natural Language)
         ↓
-  LLM (Claude) — generates SQL
+  LLM (Gemini) — generates SQL
         ↓
   SQLite — executes query against hr_attrition.db
         ↓
-  LLM (Claude) — converts results to plain English
+  LLM (Gemini) — converts results to plain English
         ↓
   Streamlit UI — displays answer + raw data + SQL
 ```
@@ -66,9 +66,9 @@ cd hr-insights-ai
 pip install -r requirements.txt
 ```
 
-**3. Add your Anthropic API key**
+**3. Add your Google AI Studio API key**
 ```bash
-export ANTHROPIC_API_KEY=your_key_here
+$env:GOOGLE_API_KEY = "your_key_here"
 ```
 
 **4. Add the database**
@@ -121,7 +121,7 @@ The annotated dataset (`annotated_dataset.json`) contains 50 HR question-answer 
 | Tool | Purpose |
 |------|---------|
 | Python | Core language |
-| Anthropic Claude API | LLM — SQL generation + answer generation |
+| Google Gemini API | LLM — SQL generation + answer generation |
 | Streamlit | Frontend UI |
 | SQLite | Structured data querying |
 | SQL | Data analysis and transformation |
